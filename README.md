@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Diego Estilo
 
-<!--
-**Diego-Estilo/Diego-Estilo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desarrollador de Software** | 🚀 **Apasionado por la tecnología, la automatización y el desarrollo web**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Sobre mí
+Soy un estudiante de **Ingeniería de Software** con interés en crear soluciones eficientes y escalables. Me gusta aprender nuevas tecnologías y trabajar en proyectos que mezclen **backend, frontend y cloud**.
+
+- 🔭 Actualmente desarrollando una **aplicación para una veterinaria** (gestión de citas y registros de mascotas).  
+- 🌱 Aprendiendo más sobre **Spring Boot, React, y despliegue en la nube (AWS / Render / Vercel)**.  
+- 💬 Me interesa el desarrollo de **APIs REST**, la **arquitectura de microservicios**, y el **diseño limpio de código**.  
+- ⚙️ Me gusta usar **Docker**, **PostgreSQL**, y **Next.js**.  
+
+---
+
+### 🧰 Tecnologías y herramientas
+🖥️ **Lenguajes:** Java, JavaScript, TypeScript, SQL  
+⚙️ **Frameworks:** Spring Boot, React, Next.js, Node.js  
+🗄️ **Bases de datos:** PostgreSQL, MySQL  
+📦 **Herramientas:** Git, Docker, Postman, IntelliJ, VSCode  
+☁️ **Deploy:** Vercel, Render, Railway  
+
+---
+
+
+
+
+
+⭐ *“El código limpio siempre gana.”*
